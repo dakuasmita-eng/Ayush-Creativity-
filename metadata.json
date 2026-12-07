@@ -1,0 +1,6 @@
+{
+  "name": "Paperbloom Studio",
+  "description": "A daily creative sanctuary for children and students to sketch, compose gentle melodies, roll story dice, and refresh their minds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
